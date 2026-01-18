@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>虚拟商品自动发货</title>
+</head>
+
+<body style="font-family:sans-serif;padding:30px">
+
+<h2>虚拟商品 · 测试版</h2>
+<p>价格：￥9.9</p>
+
+<button onclick="buy()">立即购买</button>
+
+<div id="pay" style="display:none;margin-top:20px">
+  <p>请使用支付宝扫码付款</p>
+  <img src="qrcode.png" width="200">
+  <p>付款后点击下方按钮</p>
+  <button onclick="deliver()">我已付款</button>
+</div>
+
+<div id="code" style="display:none;margin-top:20px">
+  <h3>发货内容：</h3>
+  <p>兑换码：VIP-8F2A-93KD</p>
+</div>
+
+<script>
+function buy(){
+  document.getElementById("pay").style.display="block";
+}
+function deliver(){
+  document.getElementById("code").style.display="block";
+}
+</script>
+
+</body>
+</html>
